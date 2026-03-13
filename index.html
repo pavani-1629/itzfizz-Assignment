@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Itzfizz Scroll Animation</title>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<!-- ScrollTrigger -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body class="bg-gradient-to-b from-black via-gray-900 to-black text-white overflow-x-hidden">
+
+<!-- HERO SECTION -->
+
+<section class="hero min-h-screen flex flex-col items-center text-center pt-24 px-6 relative">
+
+<!-- MAIN HEADING -->
+
+<h1 class="headline text-5xl md:text-6xl tracking-[0.7rem] font-semibold mb-8">
+
+W E L C O M E &nbsp; I T Z F I Z Z
+
+</h1>
+
+<!-- INTRO TEXT -->
+
+<p class="intro text-gray-300 max-w-xl text-lg mb-12">
+
+Driving digital innovation forward. We create modern websites,
+interactive experiences and high-performance applications
+that help brands grow in the digital world.
+
+</p>
+
+
+<!-- STATS SECTION (Assignment Format) -->
+
+<div class="stats flex flex-wrap justify-center gap-16 mb-16">
+
+<div class="stat text-center">
+
+<h2 class="count text-4xl font-bold text-cyan-400">95%</h2>
+
+<p class="text-gray-300 mt-2">Client Satisfaction</p>
+
+</div>
+
+<div class="stat text-center">
+
+<h2 class="count text-4xl font-bold text-cyan-400">120+</h2>
+
+<p class="text-gray-300 mt-2">Projects Delivered</p>
+
+</div>
+
+<div class="stat text-center">
+
+<h2 class="count text-4xl font-bold text-cyan-400">50+</h2>
+
+<p class="text-gray-300 mt-2">Global Clients</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CAR SECTION -->
+
+<div class="relative w-full h-[420px] flex items-center justify-center mb-10">
+
+<img src="car.jpg"
+class="car-back absolute left-[5%] top-16 w-[420px] opacity-40">
+
+<img src="car2.jpeg"
+class="car-main absolute z-10 w-[600px]">
+
+<img src="car3.jpeg"
+class="car-front absolute right-[5%] bottom-0 w-[420px] opacity-60">
+
+</div>
+
+
+
+<!-- CAR DESCRIPTION -->
+
+<p class="car-info text-gray-400 max-w-lg">
+
+Experience the power of innovation and performance. This hero animation
+represents speed, precision, and smooth digital experiences delivered
+by the Itzfizz development team.
+
+</p>
+
+
+
+<!-- SCROLL INDICATOR -->
+
+<div class="scroll-indicator mt-10 text-gray-400 animate-bounce text-lg">
+
+Scroll ↓
+
+</div>
+
+</section>
+
+
+
+<!-- EXTRA SCROLL SPACE -->
+
+<section class="h-[200vh] flex items-center justify-center text-4xl font-bold text-gray-300">
+
+Keep Scrolling
+
+</section>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
